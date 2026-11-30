@@ -54,8 +54,6 @@
 
         <!-- Sonar -->
         <sonar-maven-plugin.version>5.1.0.4751</sonar-maven-plugin.version>
-        <sonar.login></sonar.login>
-        <sonar.password></sonar.password>
         <sonar.token>${CODE_ANALYSIS_TOKEN}</sonar.token>
         <sonar.projectKey>uk.gov.companieshouse:item-group-workflow-api</sonar.projectKey>
         <sonar.projectName>item-group-workflow-api</sonar.projectName>
